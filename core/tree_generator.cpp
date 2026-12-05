@@ -54,8 +54,11 @@ void BinomialTree::fill_binomial_tree_values() {
     }
 }
 
-const std::vector<BinomialTreeNode>& BinomialTree::get_nodes() const {
-    return nodes;
+BinomialTreeResult BinomialTree::get_result() const {
+    BinomialTreeResult result = {.up_probability = up_probability,
+                                 .discount_factor = discount_factor,
+                                 .nodes = nodes};
+    return result;
 }
 
 unsigned int BinomialTree::get_node_index(unsigned int time_step, unsigned int node_step) const {

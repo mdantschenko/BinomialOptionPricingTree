@@ -9,7 +9,7 @@ class BinomialTree {
                      double up_factor, double down_factor, double yield,
                      OptionType option_type, ExerciseStyle exercise_style);
 
-        const std::vector<BinomialTreeNode>& get_nodes() const;
+        BinomialTreeResult get_result() const;
 
     private:
         const unsigned int tree_depth;
