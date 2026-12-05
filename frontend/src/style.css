@@ -41,3 +41,40 @@ h2 {
     border-radius: 10px;
     padding: 1rem;
 }
+
+.parameter_form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.parameter_form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.parameter_form input,
+.parameter_form select {
+    width: 8rem;
+    padding: 0.4rem;
+    font-size: 0.95rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.error_message {
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+.result {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-radius: 6px;
+    background: #ecfdf5;
+    color: var(--option_value);
+    font-size: 1.1rem;
+}
