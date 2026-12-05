@@ -1,5 +1,9 @@
 #pragma once
 
+enum class OptionType { CALL, PUT };
+
+enum class ExerciseStyle { EUROPEAN, AMERICAN };
+
 struct BinomialTreeNode {
     int time_step;
     int node_step;
