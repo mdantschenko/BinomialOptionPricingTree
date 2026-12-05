@@ -3,6 +3,8 @@ import type { BinomialTree, BinomialTreeNode, TreeParameters } from "../core/dat
 export interface TreeViewProps {
     binomial_tree: BinomialTree;
     parameters: TreeParameters;
+    calculated_from: number;
+    set_calculated_from: (time_step: number) => void;
 }
 
 export interface StepProps {

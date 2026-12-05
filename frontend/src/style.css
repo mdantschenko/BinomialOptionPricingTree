@@ -70,6 +70,45 @@ h2 {
     font-weight: 600;
 }
 
+.stepper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1rem 0;
+}
+
+.stepper button {
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--card);
+    cursor: pointer;
+}
+
+.stepper button.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+.stepper button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.result_layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+@media (min-width: 1000px) {
+    .result_layout {
+        grid-template-columns: 3fr 2fr;
+    }
+}
+
 .tree_diagram {
     width: 100%;
     height: auto;
@@ -131,6 +170,36 @@ h2 {
     gap: 1rem;
     margin: 0.5rem 0 0;
     font-size: 0.85rem;
+}
+
+.formula {
+    margin: 0.75rem 0;
+    padding: 0.6rem 0.8rem;
+    background: var(--background);
+    border-radius: 6px;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.calculation {
+    margin-top: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.calculation.exercise {
+    border-color: var(--exercise);
+    background: #fff7ed;
+}
+
+.decision {
+    float: right;
+    font-weight: 700;
 }
 
 .result {

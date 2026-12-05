@@ -25,4 +25,6 @@ export const DEFAULT_PARAMETERS: TreeParameters = {
     yield: "0.25",
 };
 
+export const NOTHING_CALCULATED = MAX_TIME_HORIZON + 1;
+
 export const DISPLAY_DECIMALS = 4;
