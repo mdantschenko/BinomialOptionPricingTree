@@ -25,3 +25,10 @@ if(WIN32)
     target_compile_definitions(binomial_tree PRIVATE _WIN32_WINNT=0x0A00)
     target_link_libraries(binomial_tree PRIVATE ws2_32)
 endif()
+
+enable_testing()
+add_executable(binomial_tree_tests tests/main.cpp tests/test_report.cpp tests/test_market.cpp
+               tests/put_call_parity_test.cpp tests/american_at_least_european_test.cpp
+               tests/american_call_equals_european_call_test.cpp tests/input_validation_test.cpp)
+target_link_libraries(binomial_tree_tests PRIVATE binomial_tree_pricing)
+add_test(NAME binomial_tree_tests COMMAND binomial_tree_tests)
