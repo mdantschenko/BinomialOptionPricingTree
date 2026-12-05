@@ -16,6 +16,17 @@ struct BinomialTreeNode {
     bool early_exercise;    // f > c
 };
 
+struct TreeParameters {
+    unsigned int time_horizon;  // N
+    double starting_price;  // S0
+    double strike_price;    // K
+    double up_factor;   // u
+    double down_factor; // d
+    double yield;   // r
+    OptionType option_type;
+    ExerciseStyle exercise_style;
+};
+
 struct BinomialTreeResult {
     double up_probability;  // p*
     double discount_factor; // 1 / (1 + r)
