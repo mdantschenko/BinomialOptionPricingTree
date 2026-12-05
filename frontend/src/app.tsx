@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { load_binomial_tree } from "./core/load_binomial_tree.tsx";
 import ParameterForm from "./components/parameter_form/parameter_form.tsx";
+import TreeView from "./components/tree_view.tsx";
 import { DEFAULT_PARAMETERS } from "./core/constants.tsx";
-import { format_number } from "./core/format_number.tsx";
 import type { BinomialTree, TreeParameters } from "./core/datastructures.tsx";
 
 export default function App() {
@@ -35,7 +35,7 @@ export default function App() {
             <ParameterForm parameters={parameters} set_parameters={set_parameters} />
             {error_message || !binomial_tree
                 ? <p className="error_message">{error_message}</p>
-                : <p className="result">Option price today: <strong>{format_number(binomial_tree.nodes[0].option_value)}</strong></p>}
+                : <TreeView binomial_tree={binomial_tree} parameters={parameters} />}
         </main>
     );
 }

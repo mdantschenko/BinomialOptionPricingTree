@@ -1,0 +1,11 @@
+export const NODE_WIDTH = 150;
+export const NODE_HEIGHT = 90;
+export const NODE_CORNER_RADIUS = 8;
+export const NODE_TEXT_PADDING = 10;
+export const NODE_TITLE_Y = 20;
+export const NODE_FIRST_VALUE_Y = 42;
+export const NODE_LINE_HEIGHT = 19;
+export const COLUMN_WIDTH = 240;
+export const ROW_HEIGHT = 110;
+export const DIAGRAM_PADDING = 20;
+export const BRANCH_LABEL_OFFSET_Y = 4;

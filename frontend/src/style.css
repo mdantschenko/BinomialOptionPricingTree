@@ -70,6 +70,69 @@ h2 {
     font-weight: 600;
 }
 
+.tree_diagram {
+    width: 100%;
+    height: auto;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 13px;
+}
+
+.edge {
+    stroke: var(--border);
+    stroke-width: 1.5;
+}
+
+.edge.active {
+    stroke: var(--expected_value);
+    stroke-width: 2.5;
+}
+
+.edge_label {
+    fill: var(--expected_value);
+    font-weight: 700;
+    stroke: var(--card);
+    stroke-width: 5px;
+    paint-order: stroke;
+}
+
+.node rect {
+    fill: var(--card);
+    stroke: var(--border);
+    stroke-width: 1.5;
+}
+
+.node.focused rect {
+    stroke: var(--accent);
+    stroke-width: 2.5;
+}
+
+.node.exercise rect {
+    fill: #fff7ed;
+    stroke: var(--exercise);
+}
+
+.node .price {
+    font-weight: 700;
+}
+
+.node .option_value {
+    font-weight: 700;
+}
+
+.price { color: var(--price); fill: var(--price); }
+.payoff { color: var(--payoff); fill: var(--payoff); }
+.expected_value { color: var(--expected_value); fill: var(--expected_value); }
+.option_value { color: var(--option_value); fill: var(--option_value); }
+.exercise_label { color: var(--exercise); fill: var(--exercise); font-weight: 700; }
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0.5rem 0 0;
+    font-size: 0.85rem;
+}
+
 .result {
     margin-top: 1rem;
     padding: 0.8rem;
